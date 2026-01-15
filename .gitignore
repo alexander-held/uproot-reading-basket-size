@@ -1,0 +1,11 @@
+# pixi environments
+.pixi/*
+!.pixi/config.toml
+
+# notebook
+.ipynb_checkpoints/
+
+# ROOT files and figures
+*.root
+*.pdf
+*.png
